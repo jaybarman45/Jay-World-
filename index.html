@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jay Barman — Front-End Web Developer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- ==========================================================================
+     1. NAVIGATION & HEADER
+     ========================================================================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Jay<span class="logo-accent">Barman</span> <span class="logo-slash">/&gt;</span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active-link">
+              <i class="fa-solid fa-house nav-icon"></i>
+              <span>Home</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">
+              <i class="fa-solid fa-user nav-icon"></i>
+              <span>About</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">
+              <i class="fa-solid fa-code nav-icon"></i>
+              <span>Skills</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">
+              <i class="fa-solid fa-diagram-project nav-icon"></i>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#qualification" class="nav-link">
+              <i class="fa-solid fa-graduation-cap nav-icon"></i>
+              <span>Journey</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">
+              <i class="fa-solid fa-paper-plane nav-icon"></i>
+              <span>Contact</span>
+            </a>
+          </li>
+        </ul>
+        <i class="fa-solid fa-xmark nav-close" id="nav-close"></i>
+      </div>
+
+      <div class="nav-controls">
+        <!-- Theme Switcher -->
+        <button class="theme-toggle" id="theme-button" aria-label="Toggle Theme">
+          <i class="fa-regular fa-sun theme-icon"></i>
+        </button>
+        <!-- Mobile Menu Hamburger -->
+        <div class="nav-toggle" id="nav-toggle">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==========================================================================
+     2. MAIN CONTENT WRAPPER
+     ========================================================================== -->
+  <main class="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <div class="hero-container container grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Available for Freelance & Tech Projects</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Jay Barman</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            <span class="typewriter-prefix">I build </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Passionate Front-End Web Developer crafting highly interactive, ultra-responsive, and pixel-perfect digital experiences with HTML5, CSS3, Modern JavaScript, and animations.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Let's Talk</span>
+              <i class="fa-regular fa-comments"></i>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="socials-label">Connect with me:</span>
+            <div class="social-links">
+              <a href="https://github.com/jaybarman45" target="_blank" class="social-link" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://instagram.com/jay_45______" target="_blank" class="social-link" aria-label="LinkedIn">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://twitter.com" target="_blank" class="social-link" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="mailto: jaybarman714@gmail.com" class="social-link" aria-label="Email">
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="code-card-wrapper">
+            <div class="code-card-header">
+              <div class="window-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="window-title">developer.js</span>
+            </div>
+            <div class="code-card-body">
+              <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Jay Barman'</span>,
+  <span class="property">role</span>: <span class="string">'Front-End Developer'</span>,
+  <span class="property">location</span>: <span class="string">'West Bengal, India'</span>,
+  <span class="property">passions</span>: [
+    <span class="string">'Web Architecture'</span>,
+    <span class="string">'UI Animations'</span>,
+    <span class="string">'Responsive Systems'</span>
+  ],
+  <span class="property">hardWorker</span>: <span class="boolean">true</span>,
+  <span class="property">hireable</span>: <span class="function">function</span>() {
+    <span class="keyword">return</span> <span class="this">this</span>.<span class="property">passions</span>.<span class="property">length</span> &gt; <span class="number">0</span>;
+  }
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down-btn" aria-label="Scroll down">
+        <i class="fa-solid fa-angles-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="section-header">
+        <span class="section-subtitle">Get To Know Me</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-container container grid">
+        <div class="about-img-box">
+          <div class="about-card-glow"></div>
+          <div class="about-avatar-container">
+            <i class="fa-solid fa-laptop-code avatar-icon"></i>
+            <div class="experience-badge">
+              <span class="exp-number">10+</span>
+              <span class="exp-text">Projects Built</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-data">
+          <h3>Architecting smooth web experiences with modern clean code</h3>
+          <p class="about-text">
+            I specialize in designing and building full-featured frontend platforms from scratch. With an eye for detailed typography, dynamic animations, and zero-overflow fluid layouts, I turn design ideas into performant code.
+          </p>
+
+          <div class="about-highlights grid">
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>Mobile First</h4>
+                <p>Ensuring 100% responsiveness without horizontal scrolling bugs.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>Interactive UI</h4>
+                <p>Bringing pages to life using JavaScript & CSS animations.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i class="fa-solid fa-gauge-high"></i>
+              </div>
+              <div class="highlight-info">
+                <h4>Optimized Performance</h4>
+                <p>Writing clean, semantic HTML and modular lightweight CSS.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta">
+            <a href="#skills" class="btn btn-primary">
+              <span>View Skill Set</span>
+              <i class="fa-solid fa-gears"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills section" id="skills">
+      <div class="section-header">
+        <span class="section-subtitle">My Technical Abilities</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-container container grid">
+        <!-- Frontend Skills Category -->
+        <div class="skills-card">
+          <div class="skills-card-header">
+            <i class="fa-solid fa-layer-group skills-header-icon"></i>
+            <h3>Front-End Engineering</h3>
+          </div>
+          <div class="skills-list">
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS3 & Layouts</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-arrows-split-up-and-left"></i> Flexbox & CSS Grid</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 95%;"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- Developer Tools & Concepts Category -->
+        <div class="skills-card">
+          <div class="skills-card-header">
+            <i class="fa-solid fa-screwdriver-wrench skills-header-icon"></i>
+            <h3>Tools & Methodologies</h3>
+          </div>
+          <div class="skills-list">
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git & Version Control</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 80%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-github"></i> GitHub Pages / Deployment</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 88%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-mobile-screen"></i> Responsive Web Design</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-code"></i> DOM Manipulation & APIs</span>
+                <span class="skill-percentage">82%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 82%;"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+      <div class="section-header">
+        <span class="section-subtitle">My Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-container container">
+        <div class="projects-grid grid">
+
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-badge">Featured</div>
+              <div class="project-placeholder-visual">
+                <i class="fa-solid fa-school project-icon"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://jaybarman45.github.io/Patlakhawa-High-School-/" target="_blank" class="project-action-btn" aria-label="Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/jaybarman45/Patlakhawa-High-School-" target="_blank" class="project-action-btn" aria-label="View Source Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Patlakhawa High School Portal</h3>
+              <p class="project-description">
+                A modern multi-section educational platform featuring custom layouts, announcements section, responsive navbar, and zero overflow bugs.
+              </p>
+              <div class="project-footer">
+                <a href="https://jaybarman45.github.io/Patlakhawa-High-School-/" target="_blank" class="project-link">
+                  <span>Visit Website</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-badge">Interactive</div>
+              <div class="project-placeholder-visual gradient-2">
+                <i class="fa-solid fa-address-card project-icon"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#home" class="project-action-btn" aria-label="Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/jaybarman45" target="_blank" class="project-action-btn" aria-label="View Source Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">Modern CSS</span>
+                <span class="tag">JS ES6</span>
+              </div>
+              <h3 class="project-title">Interactive Portfolio Website</h3>
+              <p class="project-description">
+                Ultra-responsive, animated single-page portfolio with theme switching, typewriter animations, and custom UI components built from scratch.
+              </p>
+              <div class="project-footer">
+                <a href="#home" class="project-link">
+                  <span>Preview Portfolio</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-badge">Tool</div>
+              <div class="project-placeholder-visual gradient-3">
+                <i class="fa-solid fa-calendar-days project-icon"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-action-btn" aria-label="Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/jaybarman45" target="_blank" class="project-action-btn" aria-label="View Source Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">HTML Grid</span>
+                <span class="tag">Flexbox</span>
+                <span class="tag">CSS Variables</span>
+              </div>
+              <h3 class="project-title">Academic Schedule Routine UI</h3>
+              <p class="project-description">
+                A clean, location-based timetable application displaying weekly academic routines and class schedules with dynamic styling.
+              </p>
+              <div class="project-footer">
+                <a href="#" class="project-link">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- QUALIFICATION & JOURNEY SECTION -->
+    <section class="qualification section" id="qualification">
+      <div class="section-header">
+        <span class="section-subtitle">My Background</span>
+        <h2 class="section-title">Education & Journey</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="qualification-container container">
+        <div class="timeline-wrapper">
+
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025 - Present</span>
+              <h3 class="timeline-title">Higher Secondary Education (Class 11)</h3>
+              <h4 class="timeline-subtitle">Science Stream</h4>
+              <p class="timeline-description">
+                Focusing on Physics, Chemistry, Biology, and Mathematics with a dedication to core scientific principles and web engineering skills.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-date">Completed 2026</span>
+              <h3 class="timeline-title">Class 10th Secondary Board Exams</h3>
+              <h4 class="timeline-subtitle">WBBSE Board</h4>
+              <p class="timeline-description">
+                Successfully completed secondary education with strong fundamentals in Science and Mathematics, launching an early journey into self-taught software engineering.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024 - Present</span>
+              <h3 class="timeline-title">Self-Taught Web Development</h3>
+              <h4 class="timeline-subtitle">Front-End Focus</h4>
+              <p class="timeline-description">
+                Mastered HTML5, CSS3 layout systems (Flexbox, Grid, CSS Variables), Modern ES6+ JavaScript, responsive design, and version control using Git & GitHub.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="section-header">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-container container grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <h3>Email</h3>
+              <p>contact@jaybarman.dev</p>
+              <a href="mailto:contact@jaybarman.dev" class="contact-action">Send Message</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-details">
+              <h3>Location</h3>
+              <p>West Bengal, India</p>
+              <span class="contact-action">Available Globally</span>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="contact-details">
+              <h3>GitHub</h3>
+              <p>github.com/jaybarman45</p>
+              <a href="https://github.com/jaybarman45" target="_blank" class="contact-action">Follow Profile</a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+<form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="contact-form">
+
+    <!-- Web3Forms Access Key -->
+    <input type="hidden" name="access_key" value="877cda9c-851f-44e9-ba11-05fd9a1f9271">
+
+    <!-- Honeypot Spam Protection -->
+    <input type="checkbox" name="botcheck" style="display: none;">
+
+    <div class="form-group">
+        <label for="user-name" class="form-label">Your Name</label>
+        <input
+            type="text"
+            id="user-name"
+            name="name"
+            class="form-input"
+            placeholder="e.g. Rahul Sharma"
+            autocomplete="name"
+            required>
+    </div>
+
+    <div class="form-group">
+        <label for="user-email" class="form-label">Your Email</label>
+        <input
+            type="email"
+            id="user-email"
+            name="email"
+            class="form-input"
+            placeholder="e.g. rahul@example.com"
+            autocomplete="email"
+            required>
+    </div>
+
+    <div class="form-group">
+        <label for="user-subject" class="form-label">Subject</label>
+        <input
+            type="text"
+            id="user-subject"
+            name="subject"
+            class="form-input"
+            placeholder="Project Inquiry / Hello"
+            required>
+    </div>
+
+    <div class="form-group">
+        <label for="user-message" class="form-label">Message</label>
+        <textarea
+            id="user-message"
+            name="message"
+            class="form-input form-textarea"
+            placeholder="Write your message here..."
+            required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary form-btn">
+        <span>Send Message</span>
+        <i class="fa-solid fa-paper-plane"></i>
+    </button>
+
+</form>
+        
+        
+        
+        
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+     3. FOOTER
+     ========================================================================== -->
+  <footer class="footer">
+    <div class="footer-container container grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Jay<span class="logo-accent">Barman</span> <span class="logo-slash">/&gt;</span>
+        </a>
+        <p class="footer-tagline">
+          Front-End Web Developer dedicated to writing clean, effective, and beautifully styled web interfaces.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-list">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#skills" class="footer-link">Skills</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials-group">
+        <h3 class="footer-title">Social Profiles</h3>
+        <div class="footer-socials">
+          <a href="https://github.com/jaybarman45" target="_blank" class="footer-social-link" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://instagram.com/jay_45______" target="_blank" class="footer-social-link" aria-label="LinkedIn">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank" class="footer-social-link" aria-label="Twitter">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p class="footer-copy">&copy; 2026 Jay Barman. All rights reserved.</p>
+        <p class="footer-credit">Handcrafted with <i class="fa-solid fa-heart heart-icon"></i> &amp; pure HTML/CSS/JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top Button -->
+  <a href="#home" class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- JavaScript Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
